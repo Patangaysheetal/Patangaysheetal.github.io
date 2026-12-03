@@ -1,4 +1,4 @@
 # Sheetal Patangay | Portfolio
 
-Live site: https://patangaysheetal.github.io
+Live site: https://patangaysheetal.github.io/
 
